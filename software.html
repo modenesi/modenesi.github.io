@@ -1,0 +1,254 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Software | Bernardo Modenesi</title>
+<meta name="description" content="Open-source software: pocket-audit, qJAX, GraphNetz and epiworldRcalibrate.">
+<link rel="canonical" href="https://modenesi.github.io/software.html">
+<meta property="og:title" content="Software | Bernardo Modenesi">
+<meta property="og:description" content="Open-source software: pocket-audit, qJAX, GraphNetz and epiworldRcalibrate.">
+<meta property="og:url" content="https://modenesi.github.io/software.html">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="assets/favicon-32.png" sizes="32x32">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Space+Grotesk:wght@500;600;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+a{color:#1D5C8C;text-decoration:none}a:hover{color:#123E61;text-decoration:underline}
+.nav a{color:#4A5260}.nav a:hover{color:#15181E}
+.btn a{transition:background-color .15s ease,color .15s ease,border-color .15s ease}.btn a:hover{background:#1D5C8C !important;color:#FFFFFF !important;border-color:#1D5C8C !important;text-decoration:none}
+.hb{transition:background-color .15s ease,color .15s ease,border-color .15s ease}.hb:hover{background:#1D5C8C !important;color:#FFFFFF !important;border-color:#1D5C8C !important;text-decoration:none !important}.hb.solid:hover{background:#123E61 !important;border-color:#123E61 !important}
+input[type=range]{accent-color:#1D5C8C}
+/* Accents: indigo (ai-iro, Michigan blue), maize (Michigan, ipê-amarelo), green (Brazil), vermilion (hanko seal, Utah red rock). */
+::selection{background:#FCE3A3}
+a:hover{text-decoration-color:#E8A900;text-decoration-thickness:2px;text-underline-offset:3px}
+.strata{height:7px;background:linear-gradient(#1D5C8C 0 3px,#F2B705 3px 5px,#1E7A46 5px 7px)}p a:not(.hb),li a:not(.hb),.nws a{text-decoration:underline;text-decoration-color:rgba(29,92,140,.35);text-decoration-thickness:1px;text-underline-offset:3px}p a:not(.hb):hover,li a:not(.hb):hover,.nws a:hover{text-decoration-color:#E8A900;text-decoration-thickness:2px}
+.seal{display:inline-flex;align-items:center;gap:10px}.seal img{transform:rotate(-5deg);transition:transform .2s ease}.seal:hover{text-decoration:none !important}.seal:hover img{transform:rotate(0)}
+.rh{line-height:1.25}.rh::before{content:"";display:inline-block;width:9px;height:9px;margin-right:12px;background:#F2B705;transform:rotate(45deg);position:relative;top:-3px}
+.wave{padding-top:26px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='40' height='12'%3E%3Cpath d='M0 4Q10 0 20 4T40 4' fill='none' stroke='%231D5C8C' stroke-opacity='.55' stroke-width='1.5'/%3E%3Cpath d='M0 9Q10 5 20 9T40 9' fill='none' stroke='%23F2B705' stroke-width='1.5'/%3E%3C/svg%3E") repeat-x 0 0}
+@media (max-width:560px){.stk{grid-template-columns:minmax(0,1fr) !important;row-gap:4px !important}}
+</style>
+</head>
+<body>
+<div id="dc-root"><div style="min-height: 100vh; background: rgb(255, 255, 255); color: rgb(21, 24, 30); font-family: Inter, system-ui, sans-serif; font-size: 16px; line-height: 1.6;">
+<div class="strata" aria-hidden="true"></div>
+<div style="max-width: 1040px; margin: 0px auto; padding: 28px 28px 56px; display: flex; flex-direction: column; gap: 32px;">
+
+<div class="nav" style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 8px 24px;">
+<a href="index.html" class="seal" style="font-family: &quot;Space Grotesk&quot;, sans-serif; font-size: 19px; font-weight: 600; color: rgb(21, 24, 30);"><img src="assets/favicon.svg" alt="" width="26" height="26">Bernardo Modenesi</a>
+<nav aria-label="Main" style="display: flex; flex-wrap: wrap; gap: 4px 20px; font-size: 15px; font-weight: 500; text-transform: lowercase;">
+<a href="research.html">research</a><a href="group.html">group</a><a href="software.html" style="color: rgb(29, 92, 140);">software</a><a href="teaching.html">teaching</a><a href="talks.html">talks</a><a href="files/CV_modenesi.pdf">cv</a>
+</nav>
+</div>
+
+<div style="display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 16px;">
+<div>
+<h1 style="margin: 0px; font-family: &quot;Space Grotesk&quot;, sans-serif; font-size: 40px; line-height: 1.1; font-weight: 600;">Software</h1>
+<p style="margin: 6px 0px 0px; color: rgb(59, 66, 80);">Open-source packages from our papers. Yes, we kept the seeds. All of them.</p>
+</div>
+<a href="https://github.com/modenesi" class="hb" style="display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 0px 16px; border-radius: 8px; background: rgb(21, 24, 30); color: rgb(255, 255, 255); font-size: 14px; font-weight: 600;"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m8 7-5 5 5 5"></path><path d="m16 7 5 5-5 5"></path></svg>github.com/modenesi</a>
+</div>
+
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 440px), 1fr)); gap: 20px;">
+
+<article id="pocket-audit" style="display: flex; flex-wrap: wrap; gap: 20px; padding: 24px; border: 1px solid rgb(227, 230, 235); border-radius: 14px; scroll-margin-top: 16px;">
+<div style="flex: 0 0 104px; height: 104px; border-radius: 12px; background: rgb(244, 246, 249); display: flex; align-items: center; justify-content: center;"><img src="img/logos/pocket-audit.png" alt="pocket-audit logo" style="width: 80px; height: 80px; object-fit: contain;"></div>
+<div style="flex: 1 1 240px; min-width: 0px; display: flex; flex-direction: column; gap: 6px;">
+<div style="display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px;">
+<h2 class="rh" style="margin: 0px; font-family: &quot;Space Grotesk&quot;, sans-serif; font-size: 22px; font-weight: 600;">pocket-audit</h2>
+<span style="font-size: 12px; font-weight: 600; color: rgb(59, 66, 80); background: rgb(241, 244, 248); padding: 1px 8px; border-radius: 4px;">Python</span>
+</div>
+<div style="font-weight: 600; color: rgb(29, 92, 140); line-height: 1.4;">Where is a prediction model miscalibrated, and for whom?</div>
+<p style="margin: 0px; font-size: 15px; color: rgb(59, 66, 80); line-height: 1.55;">A clinical prediction model can look well calibrated on average and still run too high or too low for some groups. pocket-audit finds those pockets, estimates the error and its uncertainty, and checks whether it differs across demographic groups.</p>
+
+<div class="btn" style="display: flex; flex-wrap: wrap; gap: 6px; margin-top: 6px;">
+
+<a href="https://github.com/modenesi/pocket-audit" style="display: inline-flex; align-items: center; min-height: 32px; padding: 0px 12px; border: 1px solid rgb(201, 214, 228); border-radius: 6px; font-size: 13px; font-weight: 600;">GitHub</a>
+
+<a href="https://arxiv.org/abs/2611.02639" style="display: inline-flex; align-items: center; min-height: 32px; padding: 0px 12px; border: 1px solid rgb(201, 214, 228); border-radius: 6px; font-size: 13px; font-weight: 600;">Paper (arXiv)</a>
+
+</div>
+</div>
+</article>
+
+<article id="qjax" style="display: flex; flex-wrap: wrap; gap: 20px; padding: 24px; border: 1px solid rgb(227, 230, 235); border-radius: 14px; scroll-margin-top: 16px;">
+<div style="flex: 0 0 104px; height: 104px; border-radius: 12px; background: rgb(244, 246, 249); display: flex; align-items: center; justify-content: center;"><img src="img/logos/qjax.png" alt="qJAX logo" style="width: 80px; height: 80px; object-fit: contain;"></div>
+<div style="flex: 1 1 240px; min-width: 0px; display: flex; flex-direction: column; gap: 6px;">
+<div style="display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px;">
+<h2 class="rh" style="margin: 0px; font-family: &quot;Space Grotesk&quot;, sans-serif; font-size: 22px; font-weight: 600;">qJAX</h2>
+<span style="font-size: 12px; font-weight: 600; color: rgb(59, 66, 80); background: rgb(241, 244, 248); padding: 1px 8px; border-radius: 4px;">Python · JAX</span>
+</div>
+<div style="font-weight: 600; color: rgb(29, 92, 140); line-height: 1.4;">Flexible machine learning with Tsallis statistics</div>
+<p style="margin: 0px; font-size: 15px; color: rgb(59, 66, 80); line-height: 1.55;">Replaces fixed rules like softmax and Shannon entropy with one tunable, differentiable parameter q that a model can learn during training. Drop-in JAX functions that work with jit and vmap.</p>
+
+<div style="margin-top: 6px; padding: 12px 14px; border-radius: 10px; background: rgb(247, 248, 250); display: flex; flex-direction: column; gap: 8px;">
+<label for="qslider" style="display: flex; justify-content: space-between; font-size: 13px; font-weight: 600;"><span>Drag q: softmax (q = 1) turns sparse (q = 2)</span><span style="font-variant-numeric: tabular-nums; color: rgb(29, 92, 140); white-space: nowrap; margin-left: 8px;">q = 1.50</span></label>
+<input id="qslider" type="range" min="100" max="200" step="5" aria-valuetext="q = 1.50" style="width: 100%;">
+<div style="display: flex; flex-direction: column; gap: 4px;">
+
+<div style="display: grid; grid-template-columns: 64px minmax(0px, 1fr) 40px; gap: 8px; align-items: center; font-size: 12px; color: rgb(59, 66, 80);"><span>option A</span><div style="height: 10px; border-radius: 5px; background: rgb(227, 230, 235);"><div style="height: 10px; border-radius: 5px; background: rgb(29, 92, 140); width: 61%;"></div></div><span style="font-variant-numeric: tabular-nums;">0.61</span></div>
+
+<div style="display: grid; grid-template-columns: 64px minmax(0px, 1fr) 40px; gap: 8px; align-items: center; font-size: 12px; color: rgb(59, 66, 80);"><span>option B</span><div style="height: 10px; border-radius: 5px; background: rgb(227, 230, 235);"><div style="height: 10px; border-radius: 5px; background: rgb(29, 92, 140); width: 28%;"></div></div><span style="font-variant-numeric: tabular-nums;">0.28</span></div>
+
+<div style="display: grid; grid-template-columns: 64px minmax(0px, 1fr) 40px; gap: 8px; align-items: center; font-size: 12px; color: rgb(59, 66, 80);"><span>option C</span><div style="height: 10px; border-radius: 5px; background: rgb(227, 230, 235);"><div style="height: 10px; border-radius: 5px; background: rgb(29, 92, 140); width: 11%;"></div></div><span style="font-variant-numeric: tabular-nums;">0.11</span></div>
+
+<div style="display: grid; grid-template-columns: 64px minmax(0px, 1fr) 40px; gap: 8px; align-items: center; font-size: 12px; color: rgb(59, 66, 80);"><span>option D</span><div style="height: 10px; border-radius: 5px; background: rgb(227, 230, 235);"><div style="height: 10px; border-radius: 5px; background: rgb(29, 92, 140); width: 1%;"></div></div><span style="font-variant-numeric: tabular-nums;">0.01</span></div>
+
+<div style="display: grid; grid-template-columns: 64px minmax(0px, 1fr) 40px; gap: 8px; align-items: center; font-size: 12px; color: rgb(59, 66, 80);"><span>option E</span><div style="height: 10px; border-radius: 5px; background: rgb(227, 230, 235);"><div style="height: 10px; border-radius: 5px; background: rgb(29, 92, 140); width: 0%;"></div></div><span style="font-variant-numeric: tabular-nums;">0</span></div>
+
+</div>
+<span style="font-size: 12px; color: rgb(74, 82, 96);">1 option gets exactly zero weight. Sparse attention, one parameter.</span>
+</div>
+
+<div class="btn" style="display: flex; flex-wrap: wrap; gap: 6px; margin-top: 6px;">
+
+<a href="https://github.com/kleyt0n/qjax" style="display: inline-flex; align-items: center; min-height: 32px; padding: 0px 12px; border: 1px solid rgb(201, 214, 228); border-radius: 6px; font-size: 13px; font-weight: 600;">GitHub</a>
+
+</div>
+</div>
+</article>
+
+<article id="graphnetz" style="display: flex; flex-wrap: wrap; gap: 20px; padding: 24px; border: 1px solid rgb(227, 230, 235); border-radius: 14px; scroll-margin-top: 16px;">
+<div style="flex: 0 0 104px; height: 104px; border-radius: 12px; background: rgb(244, 246, 249); display: flex; align-items: center; justify-content: center;"><img src="img/logos/graphnetz.png" alt="GraphNetz logo" style="width: 80px; height: 80px; object-fit: contain;"></div>
+<div style="flex: 1 1 240px; min-width: 0px; display: flex; flex-direction: column; gap: 6px;">
+<div style="display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px;">
+<h2 class="rh" style="margin: 0px; font-family: &quot;Space Grotesk&quot;, sans-serif; font-size: 22px; font-weight: 600;">GraphNetz</h2>
+<span style="font-size: 12px; font-weight: 600; color: rgb(59, 66, 80); background: rgb(241, 244, 248); padding: 1px 8px; border-radius: 4px;">Python</span>
+</div>
+<div style="font-weight: 600; color: rgb(29, 92, 140); line-height: 1.4;">Statistically rigorous graph learning benchmarks</div>
+<p style="margin: 0px; font-size: 15px; color: rgb(59, 66, 80); line-height: 1.55;">Turns “train, evaluate, table of accuracies” into a reproducible statistical report: confidence intervals, paired comparisons with multiple-testing correction, and critical-difference diagrams.</p>
+
+<div class="btn" style="display: flex; flex-wrap: wrap; gap: 6px; margin-top: 6px;">
+
+<a href="https://github.com/kleyt0n/graphnetz" style="display: inline-flex; align-items: center; min-height: 32px; padding: 0px 12px; border: 1px solid rgb(201, 214, 228); border-radius: 6px; font-size: 13px; font-weight: 600;">GitHub</a>
+
+<a href="https://arxiv.org/abs/2605.09099" style="display: inline-flex; align-items: center; min-height: 32px; padding: 0px 12px; border: 1px solid rgb(201, 214, 228); border-radius: 6px; font-size: 13px; font-weight: 600;">Paper (arXiv)</a>
+
+</div>
+</div>
+</article>
+
+<article id="epiworldrcalibrate" style="display: flex; flex-wrap: wrap; gap: 20px; padding: 24px; border: 1px solid rgb(227, 230, 235); border-radius: 14px; scroll-margin-top: 16px;">
+<div style="flex: 0 0 104px; height: 104px; border-radius: 12px; background: rgb(244, 246, 249); display: flex; align-items: center; justify-content: center;"><img src="img/logos/epiworldRcalibrate.png" alt="epiworldRcalibrate logo" style="width: 80px; height: 80px; object-fit: contain;"></div>
+<div style="flex: 1 1 240px; min-width: 0px; display: flex; flex-direction: column; gap: 6px;">
+<div style="display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px;">
+<h2 class="rh" style="margin: 0px; font-family: &quot;Space Grotesk&quot;, sans-serif; font-size: 22px; font-weight: 600;">epiworldRcalibrate</h2>
+<span style="font-size: 12px; font-weight: 600; color: rgb(59, 66, 80); background: rgb(241, 244, 248); padding: 1px 8px; border-radius: 4px;">R · CRAN</span>
+</div>
+<div style="font-weight: 600; color: rgb(29, 92, 140); line-height: 1.4;">Calibrate agent-based epidemic models in seconds</div>
+<p style="margin: 0px; font-size: 15px; color: rgb(59, 66, 80); line-height: 1.55;">Pre-trained machine learning models calibrate agent-based models built with epiworldR, so public health practitioners can run their own models without calibration expertise.</p>
+
+<div class="btn" style="display: flex; flex-wrap: wrap; gap: 6px; margin-top: 6px;">
+
+<a href="https://cran.r-project.org/web/packages/epiworldRcalibrate/index.html" style="display: inline-flex; align-items: center; min-height: 32px; padding: 0px 12px; border: 1px solid rgb(201, 214, 228); border-radius: 6px; font-size: 13px; font-weight: 600;">CRAN</a>
+
+<a href="https://github.com/sima-njf/epiworldRcalibrate" style="display: inline-flex; align-items: center; min-height: 32px; padding: 0px 12px; border: 1px solid rgb(201, 214, 228); border-radius: 6px; font-size: 13px; font-weight: 600;">GitHub</a>
+
+<a href="https://arxiv.org/abs/2509.07013" style="display: inline-flex; align-items: center; min-height: 32px; padding: 0px 12px; border: 1px solid rgb(201, 214, 228); border-radius: 6px; font-size: 13px; font-weight: 600;">Paper (arXiv)</a>
+
+</div>
+</div>
+</article>
+
+</div>
+
+<footer class="wave" style="font-size: 13px; color: rgb(90, 97, 112);">© 2026 Bernardo Modenesi · Salt Lake City, Utah</footer>
+</div>
+</div></div>
+<template id="dc-tpl"><div style="min-height: 100vh; background: #FFFFFF; color: #15181E; font-family: Inter, system-ui, sans-serif; font-size: 16px; line-height: 1.6">
+<div class="strata" aria-hidden="true"></div>
+<div style="max-width: 1040px; margin: 0 auto; padding: 28px 28px 56px; display: flex; flex-direction: column; gap: 32px">
+
+<div class="nav" style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 8px 24px">
+<a href="index.html" class="seal" style="font-family: 'Space Grotesk', sans-serif; font-size: 19px; font-weight: 600; color: #15181E"><img src="assets/favicon.svg" alt="" width="26" height="26">Bernardo Modenesi</a>
+<nav aria-label="Main" style="display: flex; flex-wrap: wrap; gap: 4px 20px; font-size: 15px; font-weight: 500; text-transform: lowercase">
+<a href="research.html">research</a><a href="group.html">group</a><a href="software.html" style="color: #1D5C8C">software</a><a href="teaching.html">teaching</a><a href="talks.html">talks</a><a href="files/CV_modenesi.pdf">cv</a>
+</nav>
+</div>
+
+<div style="display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 16px">
+<div>
+<h1 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 40px; line-height: 1.1; font-weight: 600">Software</h1>
+<p style="margin: 6px 0 0; color: #3B4250">Open-source packages from our papers. Yes, we kept the seeds. All of them.</p>
+</div>
+<a href="https://github.com/modenesi" class="hb" style="display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 0 16px; border-radius: 8px; background: #15181E; color: #FFFFFF; font-size: 14px; font-weight: 600"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m8 7-5 5 5 5"></path><path d="m16 7 5 5-5 5"></path></svg>github.com/modenesi</a>
+</div>
+
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 440px), 1fr)); gap: 20px">
+<sc-for list="{{pkgs}}" as="k" hint-placeholder-count="4">
+<article id="{{k.id}}" style="display: flex; flex-wrap: wrap; gap: 20px; padding: 24px; border: 1px solid #E3E6EB; border-radius: 14px; scroll-margin-top: 16px">
+<div style="flex: 0 0 104px; height: 104px; border-radius: 12px; background: #F4F6F9; display: flex; align-items: center; justify-content: center"><img src="{{k.logo}}" alt="{{k.name}} logo" style="width: 80px; height: 80px; object-fit: contain"></div>
+<div style="flex: 1 1 240px; min-width: 0; display: flex; flex-direction: column; gap: 6px">
+<div style="display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px">
+<h2 class="rh" style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 22px; font-weight: 600">{{k.name}}</h2>
+<span style="font-size: 12px; font-weight: 600; color: #3B4250; background: #F1F4F8; padding: 1px 8px; border-radius: 4px">{{k.tag}}</span>
+</div>
+<div style="font-weight: 600; color: #1D5C8C; line-height: 1.4">{{k.tagline}}</div>
+<p style="margin: 0; font-size: 15px; color: #3B4250; line-height: 1.55">{{k.desc}}</p>
+<sc-if value="{{k.demo}}" hint-placeholder-val="{{ false }}">
+<div style="margin-top: 6px; padding: 12px 14px; border-radius: 10px; background: #F7F8FA; display: flex; flex-direction: column; gap: 8px">
+<label for="qslider" style="display: flex; justify-content: space-between; font-size: 13px; font-weight: 600"><span>Drag q: softmax (q = 1) turns sparse (q = 2)</span><span style="font-variant-numeric: tabular-nums; color: #1D5C8C; white-space: nowrap; margin-left: 8px">q = {{qlabel}}</span></label>
+<input id="qslider" type="range" min="100" max="200" step="5" value="{{qv}}" aria-valuetext="{{qtext}}" onChange="{{onq}}" style="width: 100%">
+<div style="display: flex; flex-direction: column; gap: 4px">
+<sc-for list="{{bars}}" as="b" hint-placeholder-count="5">
+<div style="display: grid; grid-template-columns: 64px minmax(0, 1fr) 40px; gap: 8px; align-items: center; font-size: 12px; color: #3B4250"><span>{{b.label}}</span><div style="height: 10px; border-radius: 5px; background: #E3E6EB"><div style="height: 10px; border-radius: 5px; background: #1D5C8C; width: {{b.w}}"></div></div><span style="font-variant-numeric: tabular-nums">{{b.p}}</span></div>
+</sc-for>
+</div>
+<span style="font-size: 12px; color: #4A5260">{{zeros}}</span>
+</div>
+</sc-if>
+<div class="btn" style="display: flex; flex-wrap: wrap; gap: 6px; margin-top: 6px">
+<sc-for list="{{k.links}}" as="l" hint-placeholder-count="2">
+<a href="{{l.href}}" style="display: inline-flex; align-items: center; min-height: 32px; padding: 0 12px; border: 1px solid #C9D6E4; border-radius: 6px; font-size: 13px; font-weight: 600">{{l.label}}</a>
+</sc-for>
+</div>
+</div>
+</article>
+</sc-for>
+</div>
+
+<footer class="wave" style="font-size: 13px; color: #5A6170">© 2026 Bernardo Modenesi · Salt Lake City, Utah</footer>
+</div>
+</div></template>
+<script src="assets/preact.min.js"></script>
+<script src="assets/dc.js"></script>
+<script>
+class Component extends DCLogic {
+renderVals() {
+const L = (label, href) => ({ label, href });
+const qv = (this.state && this.state.qv) || 150;
+const a = qv / 100;
+const z = [2.0, 1.5, 1.1, 0.6, 0.1];
+let p;
+if (a <= 1.001) {
+const e = z.map((v) => Math.exp(v)); const s = e.reduce((x, y) => x + y, 0); p = e.map((v) => v / s);
+} else {
+const sz = z.map((v) => (a - 1) * v); const mx = Math.max(...sz);
+let lo = mx - 1, hi = mx;
+const f = (t) => sz.reduce((acc, v) => acc + Math.pow(Math.max(v - t, 0), 1 / (a - 1)), 0);
+for (let i = 0; i < 60; i++) { const mid = (lo + hi) / 2; if (f(mid) > 1) lo = mid; else hi = mid; }
+p = sz.map((v) => Math.pow(Math.max(v - lo, 0), 1 / (a - 1)));
+const s = p.reduce((x, y) => x + y, 0); p = p.map((v) => v / s);
+}
+const names = ['option A', 'option B', 'option C', 'option D', 'option E'];
+const bars = p.map((v, i) => ({ label: names[i], w: Math.round(v * 100) + '%', p: v === 0 ? '0' : v < 0.005 ? '<0.01' : v.toFixed(2) }));
+const nz = p.filter((v) => v === 0).length;
+const zeros = nz === 0 ? 'Every option keeps some weight.' : nz + (nz === 1 ? ' option gets' : ' options get') + ' exactly zero weight. Sparse attention, one parameter.';
+return {
+qv, qlabel: a.toFixed(2), qtext: 'q = ' + a.toFixed(2), bars, zeros,
+onq: (e) => this.setState({ qv: Number(e.target.value) }),
+pkgs: [
+{ id: 'pocket-audit', name: 'pocket-audit', tag: 'Python', demo: false, logo: 'img/logos/pocket-audit.png', tagline: 'Where is a prediction model miscalibrated, and for whom?', desc: 'A clinical prediction model can look well calibrated on average and still run too high or too low for some groups. pocket-audit finds those pockets, estimates the error and its uncertainty, and checks whether it differs across demographic groups.', links: [L('GitHub', 'https://github.com/modenesi/pocket-audit'), L('Paper (arXiv)', 'https://arxiv.org/abs/2611.02639')] },
+{ id: 'qjax', name: 'qJAX', tag: 'Python · JAX', demo: true, logo: 'img/logos/qjax.png', tagline: 'Flexible machine learning with Tsallis statistics', desc: 'Replaces fixed rules like softmax and Shannon entropy with one tunable, differentiable parameter q that a model can learn during training. Drop-in JAX functions that work with jit and vmap.', links: [L('GitHub', 'https://github.com/kleyt0n/qjax')] },
+{ id: 'graphnetz', name: 'GraphNetz', tag: 'Python', demo: false, logo: 'img/logos/graphnetz.png', tagline: 'Statistically rigorous graph learning benchmarks', desc: 'Turns “train, evaluate, table of accuracies” into a reproducible statistical report: confidence intervals, paired comparisons with multiple-testing correction, and critical-difference diagrams.', links: [L('GitHub', 'https://github.com/kleyt0n/graphnetz'), L('Paper (arXiv)', 'https://arxiv.org/abs/2605.09099')] },
+{ id: 'epiworldrcalibrate', name: 'epiworldRcalibrate', tag: 'R · CRAN', demo: false, logo: 'img/logos/epiworldRcalibrate.png', tagline: 'Calibrate agent-based epidemic models in seconds', desc: 'Pre-trained machine learning models calibrate agent-based models built with epiworldR, so public health practitioners can run their own models without calibration expertise.', links: [L('CRAN', 'https://cran.r-project.org/web/packages/epiworldRcalibrate/index.html'), L('GitHub', 'https://github.com/sima-njf/epiworldRcalibrate'), L('Paper (arXiv)', 'https://arxiv.org/abs/2509.07013')] }
+]
+};
+}
+}
+DC.mount(Component);
+</script>
+</body>
+</html>
