@@ -19,16 +19,16 @@ body{margin:0}
 a{color:#1D5C8C;text-decoration:none}a:hover{color:#123E61;text-decoration:underline}
 .nav a{color:#4A5260}.nav a:hover{color:#15181E}
 .ttl a{color:#15181E}.ttl a:hover{color:#1D5C8C}
-.btn a{transition:background-color .15s ease,color .15s ease,border-color .15s ease}.btn a:hover{background:#1D5C8C !important;color:#FFFFFF !important;border-color:#1D5C8C !important;text-decoration:none}
-.hb{transition:background-color .15s ease,color .15s ease,border-color .15s ease}.hb:hover{background:#1D5C8C !important;color:#FFFFFF !important;border-color:#1D5C8C !important;text-decoration:none !important}.hb.solid:hover{background:#123E61 !important;border-color:#123E61 !important}
+.btn a{transition:background-color .15s ease,color .15s ease,border-color .15s ease}.btn a:hover{background:#CC0000 !important;color:#FFFFFF !important;border-color:#CC0000 !important;text-decoration:none}
+.hb{transition:background-color .15s ease,color .15s ease,border-color .15s ease}.hb:hover{background:#CC0000 !important;color:#FFFFFF !important;border-color:#CC0000 !important;text-decoration:none !important}.hb.solid:hover{background:#A30000 !important;border-color:#A30000 !important}
 /* Accents: indigo (ai-iro, Michigan blue), maize (Michigan, ipê-amarelo), green (Brazil), vermilion (hanko seal, Utah red rock). */
 ::selection{background:#FCE3A3}
 a:hover{text-decoration-color:#E8A900;text-decoration-thickness:2px;text-underline-offset:3px}
-.strata{height:7px;background:linear-gradient(#1D5C8C 0 3px,#F2B705 3px 5px,#1E7A46 5px 7px)}p a:not(.hb),li a:not(.hb),.nws a{text-decoration:underline;text-decoration-color:rgba(29,92,140,.35);text-decoration-thickness:1px;text-underline-offset:3px}p a:not(.hb):hover,li a:not(.hb):hover,.nws a:hover{text-decoration-color:#E8A900;text-decoration-thickness:2px}
+.soc{display:inline-flex;align-items:center;justify-content:center;width:32px;height:32px;border-radius:50%;border:1px solid #E3E6EB;color:#15181E;vertical-align:middle;transition:border-color .15s ease,color .15s ease}.soc:hover{border-color:#CC0000;color:#CC0000;text-decoration:none !important}.bnr{position:relative;margin:0;height:150px;border-radius:14px;overflow:hidden;background:#E6EBF1}.bnr img{width:100%;height:100%;object-fit:cover;display:block}.bnr figcaption{position:absolute;right:12px;bottom:8px;font-size:12px;color:#FFFFFF;text-shadow:0 1px 3px rgba(0,0,0,.7)}.star{color:#E8A900}@media (max-width:560px){.bnr{height:104px}}.strata{height:7px;background:linear-gradient(#1D5C8C 0 3px,#F2B705 3px 5px,#1E7A46 5px 7px)}p a:not(.hb),li a:not(.hb),.nws a{text-decoration:underline;text-decoration-color:rgba(29,92,140,.35);text-decoration-thickness:1px;text-underline-offset:3px}p a:not(.hb):hover,li a:not(.hb):hover,.nws a:hover{text-decoration-color:#E8A900;text-decoration-thickness:2px}
 .seal{display:inline-flex;align-items:center;gap:10px}.seal img{transform:rotate(-5deg);transition:transform .2s ease}.seal:hover{text-decoration:none !important}.seal:hover img{transform:rotate(0)}
 .rh{line-height:1.25}.rh::before{content:"";display:inline-block;width:9px;height:9px;margin-right:12px;background:#F2B705;transform:rotate(45deg);position:relative;top:-3px}
-.wave{padding-top:26px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='40' height='12'%3E%3Cpath d='M0 4Q10 0 20 4T40 4' fill='none' stroke='%231D5C8C' stroke-opacity='.55' stroke-width='1.5'/%3E%3Cpath d='M0 9Q10 5 20 9T40 9' fill='none' stroke='%23F2B705' stroke-width='1.5'/%3E%3C/svg%3E") repeat-x 0 0}
-@media (max-width:560px){.stk{grid-template-columns:minmax(0,1fr) !important;row-gap:4px !important}.trial{grid-template-columns:minmax(0,1fr) auto !important;grid-auto-flow:row dense}.trial>div{grid-column:1 / -1;grid-row:auto}}
+.wave{padding-top:30px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='40' height='17'%3E%3Cpath d='M0 4Q10 0 20 4T40 4' fill='none' stroke='%231D5C8C' stroke-opacity='.55' stroke-width='1.5'/%3E%3Cpath d='M0 8.5Q10 4.5 20 8.5T40 8.5' fill='none' stroke='%23F2B705' stroke-width='1.5'/%3E%3Cpath d='M0 13Q10 9 20 13T40 13' fill='none' stroke='%23CC0000' stroke-opacity='.8' stroke-width='1.5'/%3E%3C/svg%3E") repeat-x 0 0}
+@media (max-width:560px){.stk{grid-template-columns:minmax(0,1fr) !important;row-gap:4px !important}.trial{grid-template-columns:minmax(0,1fr) auto !important;grid-auto-flow:row dense}.topic{padding:16px 16px 4px !important}.trial>div{grid-column:1 / -1;grid-row:auto}}
 </style>
 </head>
 <body>
@@ -37,28 +37,31 @@ a:hover{text-decoration-color:#E8A900;text-decoration-thickness:2px;text-underli
 <div style="max-width: 960px; margin: 0px auto; padding: 28px 28px 56px; display: flex; flex-direction: column; gap: 40px;">
 
 <div class="nav" style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 8px 24px;">
-<a href="index.html" class="seal" style="font-family: &quot;Space Grotesk&quot;, sans-serif; font-size: 19px; font-weight: 600; color: rgb(21, 24, 30);"><img src="assets/favicon.svg" alt="" width="26" height="26">Bernardo Modenesi</a>
+<a href="index.html" class="seal" style="font-family: &quot;Space Grotesk&quot;, sans-serif; font-size: 19px; font-weight: 600; color: rgb(21, 24, 30);"><img src="assets/favicon.svg" alt="" width="36" height="36">Bernardo Modenesi</a>
 <nav aria-label="Main" style="display: flex; flex-wrap: wrap; gap: 4px 20px; font-size: 15px; font-weight: 500; text-transform: lowercase;">
-<a href="research.html" style="color: rgb(29, 92, 140);">research</a><a href="group.html">group</a><a href="software.html">software</a><a href="teaching.html">teaching</a><a href="talks.html">talks</a><a href="files/CV_modenesi.pdf">cv</a>
+<a href="research.html" style="color: rgb(29, 92, 140);">research</a><a href="group.html">group</a><a href="software.html">software</a><a href="teaching.html">teaching</a><a href="talks.html">talks</a><a href="misc.html">misc</a><a href="files/CV_modenesi.pdf" target="_blank" rel="noopener">cv</a><a href="https://scholar.google.com/citations?user=rldiJ38AAAAJ&amp;hl=en" class="soc" aria-label="Google Scholar" title="Google Scholar"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><rect width="24" height="24" rx="5" fill="#4285F4"></rect><path fill="#FFFFFF" transform="translate(4 4) scale(0.6667)" d="M5.242 13.769L0 9.5 12 0l12 9.5-5.242 4.269C17.548 11.249 14.978 9.5 12 9.5c-2.977 0-5.548 1.748-6.758 4.269zM12 10a7 7 0 1 0 0 14 7 7 0 0 0 0-14z"></path></svg></a><a href="https://github.com/modenesi" class="soc" aria-label="GitHub" title="GitHub"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"></path></svg></a>
 </nav>
 </div>
 
+<figure class="bnr"><img src="img/photos/bryce_canyon.jpg" alt="Orange rock spires of Bryce Canyon" style="object-position: 50% 55%;"><figcaption>Bryce Canyon, Utah</figcaption></figure>
+
 <section style="display: flex; flex-direction: column; gap: 14px;">
 <h1 style="margin: 0px; font-family: &quot;Space Grotesk&quot;, sans-serif; font-size: 40px; line-height: 1.1; font-weight: 600;">Research</h1>
-<p style="margin: 0px; color: rgb(59, 66, 80); max-width: 680px;">Published papers, accepted papers and public preprints, by topic, newest first. Each picture is a figure from the paper. Everything else is on <a href="https://scholar.google.com/citations?user=rldiJ38AAAAJ&amp;hl=en">Google Scholar</a> and in my <a href="files/CV_modenesi.pdf">CV</a>.</p>
+<p style="margin: 0px; color: rgb(59, 66, 80); max-width: 680px;">Published papers, accepted papers and public preprints, by topic, newest first. Each picture is a figure from the paper. Everything else is on <a href="https://scholar.google.com/citations?user=rldiJ38AAAAJ&amp;hl=en">Google Scholar</a> and in my <a href="files/CV_modenesi.pdf" target="_blank" rel="noopener">CV</a>.</p>
+<a href="https://scholar.google.com/citations?user=rldiJ38AAAAJ&amp;hl=en" class="hb" style="display: inline-flex; align-items: center; gap: 8px; align-self: flex-start; min-height: 40px; padding: 0px 14px; border-radius: 999px; border: 1px solid rgb(213, 220, 229); color: rgb(21, 24, 30); font-size: 14px; font-weight: 600;"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><rect width="24" height="24" rx="5" fill="#4285F4"></rect><path fill="#FFFFFF" transform="translate(4 4) scale(0.6667)" d="M5.242 13.769L0 9.5 12 0l12 9.5-5.242 4.269C17.548 11.249 14.978 9.5 12 9.5c-2.977 0-5.548 1.748-6.758 4.269zM12 10a7 7 0 1 0 0 14 7 7 0 0 0 0-14z"></path></svg>Google Scholar</a>
 <nav aria-label="Topics" style="display: flex; flex-wrap: wrap; gap: 8px;">
-<a href="#rai" class="hb" style="display: inline-flex; align-items: center; min-height: 40px; padding: 0px 14px; border-radius: 999px; background: rgb(241, 244, 248); color: rgb(21, 24, 30); font-size: 14px; font-weight: 500;">Responsible AI</a>
-<a href="#clin" class="hb" style="display: inline-flex; align-items: center; min-height: 40px; padding: 0px 14px; border-radius: 999px; background: rgb(241, 244, 248); color: rgb(21, 24, 30); font-size: 14px; font-weight: 500;">Clinical AI</a>
-<a href="#ci" class="hb" style="display: inline-flex; align-items: center; min-height: 40px; padding: 0px 14px; border-radius: 999px; background: rgb(241, 244, 248); color: rgb(21, 24, 30); font-size: 14px; font-weight: 500;">Causal inference</a>
-<a href="#ml" class="hb" style="display: inline-flex; align-items: center; min-height: 40px; padding: 0px 14px; border-radius: 999px; background: rgb(241, 244, 248); color: rgb(21, 24, 30); font-size: 14px; font-weight: 500;">ML methods</a>
+<a href="#rai" class="hb" style="display: inline-flex; align-items: center; gap: 8px; min-height: 40px; padding: 0px 14px; border-radius: 999px; background: rgb(241, 244, 248); color: rgb(21, 24, 30); font-size: 14px; font-weight: 500;"><span aria-hidden="true" style="width: 9px; height: 9px; border-radius: 50%; background: rgb(29, 92, 140);"></span>Responsible AI</a>
+<a href="#clin" class="hb" style="display: inline-flex; align-items: center; gap: 8px; min-height: 40px; padding: 0px 14px; border-radius: 999px; background: rgb(241, 244, 248); color: rgb(21, 24, 30); font-size: 14px; font-weight: 500;"><span aria-hidden="true" style="width: 9px; height: 9px; border-radius: 50%; background: rgb(204, 0, 0);"></span>Clinical AI</a>
+<a href="#ci" class="hb" style="display: inline-flex; align-items: center; gap: 8px; min-height: 40px; padding: 0px 14px; border-radius: 999px; background: rgb(241, 244, 248); color: rgb(21, 24, 30); font-size: 14px; font-weight: 500;"><span aria-hidden="true" style="width: 9px; height: 9px; border-radius: 50%; background: rgb(30, 122, 70);"></span>Causal inference</a>
+<a href="#ml" class="hb" style="display: inline-flex; align-items: center; gap: 8px; min-height: 40px; padding: 0px 14px; border-radius: 999px; background: rgb(241, 244, 248); color: rgb(21, 24, 30); font-size: 14px; font-weight: 500;"><span aria-hidden="true" style="width: 9px; height: 9px; border-radius: 50%; background: rgb(232, 169, 0);"></span>ML methods</a>
 <a href="#ongoing" class="hb" style="display: inline-flex; align-items: center; min-height: 40px; padding: 0px 14px; border-radius: 999px; background: rgb(241, 244, 248); color: rgb(21, 24, 30); font-size: 14px; font-weight: 500;">Ongoing projects</a>
 <a href="#earlier" class="hb" style="display: inline-flex; align-items: center; min-height: 40px; padding: 0px 14px; border-radius: 999px; background: rgb(241, 244, 248); color: rgb(21, 24, 30); font-size: 14px; font-weight: 500;">Earlier: labor &amp; economics</a>
 </nav>
 </section>
 
 
-<section id="rai" style="display: flex; flex-direction: column;">
-<h2 class="rh" style="margin: 0px; font-family: &quot;Space Grotesk&quot;, sans-serif; font-size: 24px; font-weight: 600;">Responsible AI</h2>
+<section id="rai" class="topic" style="display: flex; flex-direction: column; padding: 22px 26px 6px; border-width: 5px 1px 1px; border-style: solid; border-color: rgb(29, 92, 140) rgb(227, 230, 235) rgb(227, 230, 235); border-image: none; border-radius: 14px; scroll-margin-top: 16px;">
+<div style="display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 4px 14px;"><h2 class="rh" style="margin: 0px; font-family: &quot;Space Grotesk&quot;, sans-serif; font-size: 28px; font-weight: 600;">Responsible AI</h2><span style="font-size: 13px; font-weight: 600; color: rgb(90, 97, 112);">3 papers</span></div>
 <p style="margin: 2px 0px 6px; color: rgb(90, 97, 112); font-size: 15px; max-width: 720px;">Detecting and quantifying discrimination and uncertainty disparities in deployed models.</p>
 
 <article style="display: flex; flex-wrap: wrap; gap: 12px 24px; padding: 18px 0px; border-top: 1px solid rgb(238, 241, 244);">
@@ -134,8 +137,8 @@ a:hover{text-decoration-color:#E8A900;text-decoration-thickness:2px;text-underli
 
 </section>
 
-<section id="clin" style="display: flex; flex-direction: column;">
-<h2 class="rh" style="margin: 0px; font-family: &quot;Space Grotesk&quot;, sans-serif; font-size: 24px; font-weight: 600;">Clinical AI</h2>
+<section id="clin" class="topic" style="display: flex; flex-direction: column; padding: 22px 26px 6px; border-width: 5px 1px 1px; border-style: solid; border-color: rgb(204, 0, 0) rgb(227, 230, 235) rgb(227, 230, 235); border-image: none; border-radius: 14px; scroll-margin-top: 16px;">
+<div style="display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 4px 14px;"><h2 class="rh" style="margin: 0px; font-family: &quot;Space Grotesk&quot;, sans-serif; font-size: 28px; font-weight: 600;">Clinical AI</h2><span style="font-size: 13px; font-weight: 600; color: rgb(90, 97, 112);">2 papers</span></div>
 <p style="margin: 2px 0px 6px; color: rgb(90, 97, 112); font-size: 15px; max-width: 720px;">Measuring and improving high-stakes clinical decisions with machine learning.</p>
 
 <article style="display: flex; flex-wrap: wrap; gap: 12px 24px; padding: 18px 0px; border-top: 1px solid rgb(238, 241, 244);">
@@ -184,8 +187,8 @@ a:hover{text-decoration-color:#E8A900;text-decoration-thickness:2px;text-underli
 
 </section>
 
-<section id="ci" style="display: flex; flex-direction: column;">
-<h2 class="rh" style="margin: 0px; font-family: &quot;Space Grotesk&quot;, sans-serif; font-size: 24px; font-weight: 600;">Causal inference</h2>
+<section id="ci" class="topic" style="display: flex; flex-direction: column; padding: 22px 26px 6px; border-width: 5px 1px 1px; border-style: solid; border-color: rgb(30, 122, 70) rgb(227, 230, 235) rgb(227, 230, 235); border-image: none; border-radius: 14px; scroll-margin-top: 16px;">
+<div style="display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 4px 14px;"><h2 class="rh" style="margin: 0px; font-family: &quot;Space Grotesk&quot;, sans-serif; font-size: 28px; font-weight: 600;">Causal inference</h2><span style="font-size: 13px; font-weight: 600; color: rgb(90, 97, 112);">1 paper</span></div>
 <p style="margin: 2px 0px 6px; color: rgb(90, 97, 112); font-size: 15px; max-width: 720px;">Estimators that stay honest when the comparison you need does not exist in the data.</p>
 
 <article style="display: flex; flex-wrap: wrap; gap: 12px 24px; padding: 18px 0px; border-top: 1px solid rgb(238, 241, 244);">
@@ -213,8 +216,8 @@ a:hover{text-decoration-color:#E8A900;text-decoration-thickness:2px;text-underli
 
 </section>
 
-<section id="ml" style="display: flex; flex-direction: column;">
-<h2 class="rh" style="margin: 0px; font-family: &quot;Space Grotesk&quot;, sans-serif; font-size: 24px; font-weight: 600;">ML methods &amp; scientific ML</h2>
+<section id="ml" class="topic" style="display: flex; flex-direction: column; padding: 22px 26px 6px; border-width: 5px 1px 1px; border-style: solid; border-color: rgb(232, 169, 0) rgb(227, 230, 235) rgb(227, 230, 235); border-image: none; border-radius: 14px; scroll-margin-top: 16px;">
+<div style="display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 4px 14px;"><h2 class="rh" style="margin: 0px; font-family: &quot;Space Grotesk&quot;, sans-serif; font-size: 28px; font-weight: 600;">ML methods &amp; scientific ML</h2><span style="font-size: 13px; font-weight: 600; color: rgb(90, 97, 112);">5 papers</span></div>
 <p style="margin: 2px 0px 6px; color: rgb(90, 97, 112); font-size: 15px; max-width: 720px;">Graph learning, information-theoretic objectives, and fast calibration of scientific models.</p>
 
 <article style="display: flex; flex-wrap: wrap; gap: 12px 24px; padding: 18px 0px; border-top: 1px solid rgb(238, 241, 244);">
@@ -387,28 +390,31 @@ a:hover{text-decoration-color:#E8A900;text-decoration-thickness:2px;text-underli
 <div style="max-width: 960px; margin: 0 auto; padding: 28px 28px 56px; display: flex; flex-direction: column; gap: 40px">
 
 <div class="nav" style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 8px 24px">
-<a href="index.html" class="seal" style="font-family: 'Space Grotesk', sans-serif; font-size: 19px; font-weight: 600; color: #15181E"><img src="assets/favicon.svg" alt="" width="26" height="26">Bernardo Modenesi</a>
+<a href="index.html" class="seal" style="font-family: 'Space Grotesk', sans-serif; font-size: 19px; font-weight: 600; color: #15181E"><img src="assets/favicon.svg" alt="" width="36" height="36">Bernardo Modenesi</a>
 <nav aria-label="Main" style="display: flex; flex-wrap: wrap; gap: 4px 20px; font-size: 15px; font-weight: 500; text-transform: lowercase">
-<a href="research.html" style="color: #1D5C8C">research</a><a href="group.html">group</a><a href="software.html">software</a><a href="teaching.html">teaching</a><a href="talks.html">talks</a><a href="files/CV_modenesi.pdf">cv</a>
+<a href="research.html" style="color: #1D5C8C">research</a><a href="group.html">group</a><a href="software.html">software</a><a href="teaching.html">teaching</a><a href="talks.html">talks</a><a href="misc.html">misc</a><a href="files/CV_modenesi.pdf" target="_blank" rel="noopener">cv</a><a href="https://scholar.google.com/citations?user=rldiJ38AAAAJ&amp;hl=en" class="soc" aria-label="Google Scholar" title="Google Scholar"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><rect width="24" height="24" rx="5" fill="#4285F4"></rect><path fill="#FFFFFF" transform="translate(4 4) scale(0.6667)" d="M5.242 13.769L0 9.5 12 0l12 9.5-5.242 4.269C17.548 11.249 14.978 9.5 12 9.5c-2.977 0-5.548 1.748-6.758 4.269zM12 10a7 7 0 1 0 0 14 7 7 0 0 0 0-14z"></path></svg></a><a href="https://github.com/modenesi" class="soc" aria-label="GitHub" title="GitHub"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"></path></svg></a>
 </nav>
 </div>
 
+<figure class="bnr"><img src="img/photos/bryce_canyon.jpg" alt="Orange rock spires of Bryce Canyon" style="object-position: 50% 55%"><figcaption>Bryce Canyon, Utah</figcaption></figure>
+
 <section style="display: flex; flex-direction: column; gap: 14px">
 <h1 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 40px; line-height: 1.1; font-weight: 600">Research</h1>
-<p style="margin: 0; color: #3B4250; max-width: 680px">Published papers, accepted papers and public preprints, by topic, newest first. Each picture is a figure from the paper. Everything else is on <a href="https://scholar.google.com/citations?user=rldiJ38AAAAJ&amp;hl=en">Google Scholar</a> and in my <a href="files/CV_modenesi.pdf">CV</a>.</p>
+<p style="margin: 0; color: #3B4250; max-width: 680px">Published papers, accepted papers and public preprints, by topic, newest first. Each picture is a figure from the paper. Everything else is on <a href="https://scholar.google.com/citations?user=rldiJ38AAAAJ&amp;hl=en">Google Scholar</a> and in my <a href="files/CV_modenesi.pdf" target="_blank" rel="noopener">CV</a>.</p>
+<a href="https://scholar.google.com/citations?user=rldiJ38AAAAJ&amp;hl=en" class="hb" style="display: inline-flex; align-items: center; gap: 8px; align-self: flex-start; min-height: 40px; padding: 0 14px; border-radius: 999px; border: 1px solid #D5DCE5; color: #15181E; font-size: 14px; font-weight: 600"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><rect width="24" height="24" rx="5" fill="#4285F4"></rect><path fill="#FFFFFF" transform="translate(4 4) scale(0.6667)" d="M5.242 13.769L0 9.5 12 0l12 9.5-5.242 4.269C17.548 11.249 14.978 9.5 12 9.5c-2.977 0-5.548 1.748-6.758 4.269zM12 10a7 7 0 1 0 0 14 7 7 0 0 0 0-14z"></path></svg>Google Scholar</a>
 <nav aria-label="Topics" style="display: flex; flex-wrap: wrap; gap: 8px">
-<a href="#rai" class="hb" style="display: inline-flex; align-items: center; min-height: 40px; padding: 0 14px; border-radius: 999px; background: #F1F4F8; color: #15181E; font-size: 14px; font-weight: 500">Responsible AI</a>
-<a href="#clin" class="hb" style="display: inline-flex; align-items: center; min-height: 40px; padding: 0 14px; border-radius: 999px; background: #F1F4F8; color: #15181E; font-size: 14px; font-weight: 500">Clinical AI</a>
-<a href="#ci" class="hb" style="display: inline-flex; align-items: center; min-height: 40px; padding: 0 14px; border-radius: 999px; background: #F1F4F8; color: #15181E; font-size: 14px; font-weight: 500">Causal inference</a>
-<a href="#ml" class="hb" style="display: inline-flex; align-items: center; min-height: 40px; padding: 0 14px; border-radius: 999px; background: #F1F4F8; color: #15181E; font-size: 14px; font-weight: 500">ML methods</a>
+<a href="#rai" class="hb" style="display: inline-flex; align-items: center; gap: 8px; min-height: 40px; padding: 0 14px; border-radius: 999px; background: #F1F4F8; color: #15181E; font-size: 14px; font-weight: 500"><span aria-hidden="true" style="width: 9px; height: 9px; border-radius: 50%; background: #1D5C8C"></span>Responsible AI</a>
+<a href="#clin" class="hb" style="display: inline-flex; align-items: center; gap: 8px; min-height: 40px; padding: 0 14px; border-radius: 999px; background: #F1F4F8; color: #15181E; font-size: 14px; font-weight: 500"><span aria-hidden="true" style="width: 9px; height: 9px; border-radius: 50%; background: #CC0000"></span>Clinical AI</a>
+<a href="#ci" class="hb" style="display: inline-flex; align-items: center; gap: 8px; min-height: 40px; padding: 0 14px; border-radius: 999px; background: #F1F4F8; color: #15181E; font-size: 14px; font-weight: 500"><span aria-hidden="true" style="width: 9px; height: 9px; border-radius: 50%; background: #1E7A46"></span>Causal inference</a>
+<a href="#ml" class="hb" style="display: inline-flex; align-items: center; gap: 8px; min-height: 40px; padding: 0 14px; border-radius: 999px; background: #F1F4F8; color: #15181E; font-size: 14px; font-weight: 500"><span aria-hidden="true" style="width: 9px; height: 9px; border-radius: 50%; background: #E8A900"></span>ML methods</a>
 <a href="#ongoing" class="hb" style="display: inline-flex; align-items: center; min-height: 40px; padding: 0 14px; border-radius: 999px; background: #F1F4F8; color: #15181E; font-size: 14px; font-weight: 500">Ongoing projects</a>
 <a href="#earlier" class="hb" style="display: inline-flex; align-items: center; min-height: 40px; padding: 0 14px; border-radius: 999px; background: #F1F4F8; color: #15181E; font-size: 14px; font-weight: 500">Earlier: labor &amp; economics</a>
 </nav>
 </section>
 
 <sc-for list="{{groups}}" as="g" hint-placeholder-count="4">
-<section id="{{g.id}}" style="display: flex; flex-direction: column">
-<h2 class="rh" style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 24px; font-weight: 600">{{g.title}}</h2>
+<section id="{{g.id}}" class="topic" style="display: flex; flex-direction: column; padding: 22px 26px 6px; border: 1px solid #E3E6EB; border-top: 5px solid {{g.color}}; border-radius: 14px; scroll-margin-top: 16px">
+<div style="display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 4px 14px"><h2 class="rh" style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 28px; font-weight: 600">{{g.title}}</h2><span style="font-size: 13px; font-weight: 600; color: #5A6170">{{g.n}}</span></div>
 <p style="margin: 2px 0 6px; color: #5A6170; font-size: 15px; max-width: 720px">{{g.blurb}}</p>
 <sc-for list="{{g.papers}}" as="p" hint-placeholder-count="2">
 <article style="display: flex; flex-wrap: wrap; gap: 12px 24px; padding: 18px 0; border-top: 1px solid #EEF1F4">
@@ -529,30 +535,31 @@ const share = this._ref.filter((x) => x >= Math.abs(d.smd) - 1e-9).length / this
 this.setState({ draw: { t: d.t, c: d.c, smd: d.smd, share } });
 };
 const more = !!(this.state && this.state.more);
+const G = (gs) => gs.map((g) => ({ ...g, n: g.papers.length + (g.papers.length === 1 ? ' paper' : ' papers') }));
 return { tm, cm, tw, cw, verdict, randomize,
 showMore: more, moreOpen: more ? 'true' : 'false', moreLabel: more ? 'Hide the list' : '7 earlier papers in economics and public policy',
 toggleMore: () => this.setState({ more: !more }),
-groups: [
-{ id: 'rai', title: 'Responsible AI', blurb: 'Detecting and quantifying discrimination and uncertainty disparities in deployed models.', papers: [
+groups: G([
+{ id: 'rai', color: '#1D5C8C', title: 'Responsible AI', blurb: 'Detecting and quantifying discrimination and uncertainty disparities in deployed models.', papers: [
 P({ img: 'img/thumbs/pocket.png', alt: 'Scatter of pockets where risk is over- or under-predicted', url: 'https://arxiv.org/abs/2611.02639', title: 'Where Is a Prediction Model Miscalibrated, and for Whom? Local Audits in Outcome-Learned Pockets', post: ', Chen T, Najafzadehkhoei S, Wang L, Diwan A, Knudsen B', status: 'Accepted', venue: 'AICCC 2026, ACM Proceedings', role: 'First author', tldr: 'A model can look calibrated on average and still run high or low for some patients. We find those pockets, and say for whom.', links: [L('Paper (arXiv)', 'https://arxiv.org/abs/2611.02639'), L('Code: pocket-audit', 'https://github.com/modenesi/pocket-audit'), L('Slides', 'files/Modenesi_AICCC2026_slides.pdf'), bib] }),
 P({ url: 'https://doi.org/10.5753/laai-ethics.2024.32473', title: 'AI, Society and Environment: A Possible Complex System Framework', pre: 'da Costa K, ', post: ', Blay EA, Munoz C', status: 'Published', venue: 'LAAI-Ethics 2024', role: 'Senior author', tldr: 'A complex-systems view of how AI, society and the environment interact, and where AI’s systemic risks come from.', links: [L('Paper (DOI)', 'https://doi.org/10.5753/laai-ethics.2024.32473'), bib] }),
 P({ img: 'img/thumbs/xai.png', alt: 'Diagram of types of explainability methods', url: 'https://arxiv.org/abs/2302.12094', title: 'Evaluating Explainability in Machine Learning Predictions through Explainer-Agnostic Metrics', pre: 'Munoz C, da Costa K, ', post: ', Koshiyama A', status: 'Preprint', venue: '2023', tldr: 'Six model-agnostic metrics that score how explainable a model’s predictions are, so models can be chosen for transparency as well as accuracy.', links: [L('Paper (arXiv)', 'https://arxiv.org/abs/2302.12094'), bib] })
 ] },
-{ id: 'clin', title: 'Clinical AI', blurb: 'Measuring and improving high-stakes clinical decisions with machine learning.', papers: [
+{ id: 'clin', color: '#CC0000', title: 'Clinical AI', blurb: 'Measuring and improving high-stakes clinical decisions with machine learning.', papers: [
 P({ img: 'img/thumbs/sdm.png', alt: 'Heatmap of agreement by behavior and model', url: 'https://arxiv.org/abs/2608.14792', title: 'Prompting Is Not Enough: Supervised Baselines and Leakage Control for Measuring Shared Decision-Making with LLMs in Pediatric Encounters', post: ', Lin J, Kaphingst K, Zhu A, Wheeler M, Zhang P, Fagerlin A', status: 'Preprint', venue: '2026', role: 'First author', tldr: 'In real pediatric encounters, zero-shot LLM prompting lost to a modest supervised classifier at detecting shared decision-making.', links: [L('Paper (arXiv)', 'https://arxiv.org/abs/2608.14792'), bib] }),
 P({ url: 'https://doi.org/10.1161/JAHA.125.047792', title: 'Out-of-Pocket Costs and Antihypertensive Medication Use Among Veterans: A Natural Experiment', pre: 'Zheutlin AR, Chaitoff A, Addo D, Jacobs JA, Derington CG, Stulberg EL, Glynn P, ', post: ', Cohen J, Bress AP', status: 'Published', venue: 'Journal of the American Heart Association 2026', tldr: 'A natural experiment on how out-of-pocket costs affect veterans’ use of blood-pressure medication.', links: [L('Paper (DOI)', 'https://doi.org/10.1161/JAHA.125.047792'), bib] })
 ] },
-{ id: 'ci', title: 'Causal inference', blurb: 'Estimators that stay honest when the comparison you need does not exist in the data.', papers: [
+{ id: 'ci', color: '#1E7A46', title: 'Causal inference', blurb: 'Estimators that stay honest when the comparison you need does not exist in the data.', papers: [
 P({ img: 'img/thumbs/decomp.png', alt: 'Observed and counterfactual net-wealth distributions', url: 'https://arxiv.org/abs/2405.05759', title: 'Advancing Distribution Decomposition Methods Beyond Common Supports: Applications to Racial Wealth Disparities', status: 'Preprint', venue: '2024', role: 'Sole author', tldr: 'Decomposes the Black–white wealth gap without trimming people outside common support; they account for 3–19% of the gap.', links: [L('Paper (arXiv)', 'https://arxiv.org/abs/2405.05759'), bib] })
 ] },
-{ id: 'ml', title: 'ML methods & scientific ML', blurb: 'Graph learning, information-theoretic objectives, and fast calibration of scientific models.', papers: [
+{ id: 'ml', color: '#E8A900', title: 'ML methods & scientific ML', blurb: 'Graph learning, information-theoretic objectives, and fast calibration of scientific models.', papers: [
 P({ img: 'img/thumbs/graphnetz.png', alt: 'Bar charts of model accuracy across graph domains', url: 'https://arxiv.org/abs/2605.09099', title: 'GraphNetz: Statistical Benchmarking of Graph Neural Networks with Paired Tests and Rank Aggregation', pre: 'da Costa K, ', status: 'Published', venue: 'Learning on Graphs Conference 2026', role: 'Equal contribution', tldr: 'Turns “a table of accuracies” into confidence intervals, paired tests and rank comparisons.', links: [L('Paper (arXiv)', 'https://arxiv.org/abs/2605.09099'), L('Code: GraphNetz', 'https://github.com/kleyt0n/graphnetz'), bib] }),
 P({ img: 'img/thumbs/tsallis.png', alt: 'Classification boundaries for different values of q', url: 'https://doi.org/10.1016/j.physa.2026.132119', title: 'Perspectives on Tsallis Statistics for Artificial Intelligence', pre: 'da Costa K, ', status: 'Published', venue: 'Physica A 2026, 702, 132119', role: 'Senior author', tldr: 'A map of where Tsallis statistics meets AI: one parameter, q, tunes models between dense and sparse behavior.', links: [L('Paper (DOI)', 'https://doi.org/10.1016/j.physa.2026.132119'), bib] }),
 P({ img: 'img/thumbs/ltga.png', alt: 'Histograms of learned per-edge q', url: 'https://arxiv.org/abs/2608.02938', title: 'When Should Graph Attention Be Sparse? Learning a Per-Edge Tsallis Index', pre: 'da Costa K, ', status: 'Preprint', venue: '2026', role: 'Senior author', tldr: 'Learning q per edge matches a tuned grid in a single run, and the edges it prunes are mostly ones that hurt accuracy.', links: [L('Paper (arXiv)', 'https://arxiv.org/abs/2608.02938')] }),
 P({ url: 'https://arxiv.org/abs/2609.29546', title: 'Generalized Graph Variational Autoencoders: Bounded Divergences Control Posterior Collapse', pre: 'da Costa K, ', post: ', Menezes IFM, Lopes H', status: 'Preprint', venue: '2026', tldr: 'Graph variational autoencoders where bounded divergences keep the latent space from collapsing.', links: [L('Paper (arXiv)', 'https://arxiv.org/abs/2609.29546')] }),
 P({ img: 'img/thumbs/abm.png', alt: 'Predicted versus actual parameter values', url: 'https://arxiv.org/abs/2509.07013', title: 'Generalized Machine Learning for Fast Calibration of Agent-Based Epidemic Models', pre: 'Najafzadehkhoei S, Vega Yon G, Meyer DS, ', status: 'Under review', venue: '2025, arXiv preprint', role: 'Senior author', tldr: 'Pre-trained models calibrate agent-based epidemic models in seconds.', links: [L('Paper (arXiv)', 'https://arxiv.org/abs/2509.07013'), L('R package', 'https://cran.r-project.org/web/packages/epiworldRcalibrate/index.html'), bib] })
 ] }
-] };
+]) };
 }
 }
 DC.mount(Component);

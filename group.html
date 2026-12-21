@@ -22,10 +22,10 @@ a{color:#1D5C8C;text-decoration:none}a:hover{color:#123E61;text-decoration:under
 /* Accents: indigo (ai-iro, Michigan blue), maize (Michigan, ipê-amarelo), green (Brazil), vermilion (hanko seal, Utah red rock). */
 ::selection{background:#FCE3A3}
 a:hover{text-decoration-color:#E8A900;text-decoration-thickness:2px;text-underline-offset:3px}
-.strata{height:7px;background:linear-gradient(#1D5C8C 0 3px,#F2B705 3px 5px,#1E7A46 5px 7px)}p a:not(.hb),li a:not(.hb),.nws a{text-decoration:underline;text-decoration-color:rgba(29,92,140,.35);text-decoration-thickness:1px;text-underline-offset:3px}p a:not(.hb):hover,li a:not(.hb):hover,.nws a:hover{text-decoration-color:#E8A900;text-decoration-thickness:2px}
+.soc{display:inline-flex;align-items:center;justify-content:center;width:32px;height:32px;border-radius:50%;border:1px solid #E3E6EB;color:#15181E;vertical-align:middle;transition:border-color .15s ease,color .15s ease}.soc:hover{border-color:#CC0000;color:#CC0000;text-decoration:none !important}.bnr{position:relative;margin:0;height:150px;border-radius:14px;overflow:hidden;background:#E6EBF1}.bnr img{width:100%;height:100%;object-fit:cover;display:block}.bnr figcaption{position:absolute;right:12px;bottom:8px;font-size:12px;color:#FFFFFF;text-shadow:0 1px 3px rgba(0,0,0,.7)}.star{color:#E8A900}@media (max-width:560px){.bnr{height:104px}}.strata{height:7px;background:linear-gradient(#1D5C8C 0 3px,#F2B705 3px 5px,#1E7A46 5px 7px)}p a:not(.hb),li a:not(.hb),.nws a{text-decoration:underline;text-decoration-color:rgba(29,92,140,.35);text-decoration-thickness:1px;text-underline-offset:3px}p a:not(.hb):hover,li a:not(.hb):hover,.nws a:hover{text-decoration-color:#E8A900;text-decoration-thickness:2px}
 .seal{display:inline-flex;align-items:center;gap:10px}.seal img{transform:rotate(-5deg);transition:transform .2s ease}.seal:hover{text-decoration:none !important}.seal:hover img{transform:rotate(0)}
 .rh{line-height:1.25}.rh::before{content:"";display:inline-block;width:9px;height:9px;margin-right:12px;background:#F2B705;transform:rotate(45deg);position:relative;top:-3px}
-.wave{padding-top:26px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='40' height='12'%3E%3Cpath d='M0 4Q10 0 20 4T40 4' fill='none' stroke='%231D5C8C' stroke-opacity='.55' stroke-width='1.5'/%3E%3Cpath d='M0 9Q10 5 20 9T40 9' fill='none' stroke='%23F2B705' stroke-width='1.5'/%3E%3C/svg%3E") repeat-x 0 0}
+.wave{padding-top:30px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='40' height='17'%3E%3Cpath d='M0 4Q10 0 20 4T40 4' fill='none' stroke='%231D5C8C' stroke-opacity='.55' stroke-width='1.5'/%3E%3Cpath d='M0 8.5Q10 4.5 20 8.5T40 8.5' fill='none' stroke='%23F2B705' stroke-width='1.5'/%3E%3Cpath d='M0 13Q10 9 20 13T40 13' fill='none' stroke='%23CC0000' stroke-opacity='.8' stroke-width='1.5'/%3E%3C/svg%3E") repeat-x 0 0}
 @media (max-width:560px){.stk{grid-template-columns:minmax(0,1fr) !important;row-gap:4px !important}}
 </style>
 </head>
@@ -35,16 +35,20 @@ a:hover{text-decoration-color:#E8A900;text-decoration-thickness:2px;text-underli
 <div style="max-width: 960px; margin: 0px auto; padding: 28px 28px 56px; display: flex; flex-direction: column; gap: 40px;">
 
 <div class="nav" style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 8px 24px;">
-<a href="index.html" class="seal" style="font-family: &quot;Space Grotesk&quot;, sans-serif; font-size: 19px; font-weight: 600; color: rgb(21, 24, 30);"><img src="assets/favicon.svg" alt="" width="26" height="26">Bernardo Modenesi</a>
+<a href="index.html" class="seal" style="font-family: &quot;Space Grotesk&quot;, sans-serif; font-size: 19px; font-weight: 600; color: rgb(21, 24, 30);"><img src="assets/favicon.svg" alt="" width="36" height="36">Bernardo Modenesi</a>
 <nav aria-label="Main" style="display: flex; flex-wrap: wrap; gap: 4px 20px; font-size: 15px; font-weight: 500; text-transform: lowercase;">
-<a href="research.html">research</a><a href="group.html" style="color: rgb(29, 92, 140);">group</a><a href="software.html">software</a><a href="teaching.html">teaching</a><a href="talks.html">talks</a><a href="files/CV_modenesi.pdf">cv</a>
+<a href="research.html">research</a><a href="group.html" style="color: rgb(29, 92, 140);">group</a><a href="software.html">software</a><a href="teaching.html">teaching</a><a href="talks.html">talks</a><a href="misc.html">misc</a><a href="files/CV_modenesi.pdf" target="_blank" rel="noopener">cv</a><a href="https://scholar.google.com/citations?user=rldiJ38AAAAJ&amp;hl=en" class="soc" aria-label="Google Scholar" title="Google Scholar"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><rect width="24" height="24" rx="5" fill="#4285F4"></rect><path fill="#FFFFFF" transform="translate(4 4) scale(0.6667)" d="M5.242 13.769L0 9.5 12 0l12 9.5-5.242 4.269C17.548 11.249 14.978 9.5 12 9.5c-2.977 0-5.548 1.748-6.758 4.269zM12 10a7 7 0 1 0 0 14 7 7 0 0 0 0-14z"></path></svg></a><a href="https://github.com/modenesi" class="soc" aria-label="GitHub" title="GitHub"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"></path></svg></a>
 </nav>
 </div>
+
+<figure class="bnr"><img src="img/photos/wasatch_lake.jpg" alt="A mountain lake reflecting granite peaks" style="object-position: 50% 45%;"><figcaption>Big Cottonwood Canyon, Utah</figcaption></figure>
 
 <section style="display: flex; flex-direction: column; gap: 10px; max-width: 720px;">
 <h1 style="margin: 0px; font-family: &quot;Space Grotesk&quot;, sans-serif; font-size: 40px; line-height: 1.1; font-weight: 600;">Group</h1>
 <p style="margin: 0px; font-size: 18px; color: rgb(59, 66, 80);">The students and postdocs I advise and mentor, and what they work on.</p>
 </section>
+
+<div style="display: flex; flex-wrap: wrap; gap: 6px 14px; align-items: baseline; padding: 14px 18px; border-radius: 10px; background: rgb(238, 244, 250); border-left: 4px solid rgb(242, 183, 5);"><span style="font-size: 12px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: rgb(29, 92, 140);"><span class="star" aria-hidden="true">★</span> Postdocs</span><span style="flex: 1 1 420px; font-size: 15px;">Apply to Utah's <a href="https://rai.utah.edu/opportunities/postdoctoral-fellows/">Responsible AI Postdoctoral Fellowship</a> and name me as your mentor: the fellowship lists me as a <a href="https://rai.utah.edu/opportunities/postdoctoral-fellows/interested-faculty/">possible mentor</a>.</span></div>
 
 <section style="display: flex; flex-direction: column; gap: 14px;">
 <h2 class="rh" style="margin: 0px; font-family: &quot;Space Grotesk&quot;, sans-serif; font-size: 24px; font-weight: 600;">Current</h2>
@@ -60,8 +64,6 @@ a:hover{text-decoration-color:#E8A900;text-decoration-thickness:2px;text-underli
 
 <div style="display: flex; flex-direction: column; gap: 2px; padding: 16px 18px; border-width: 3px 1px 1px; border-style: solid; border-color: rgb(29, 92, 140) rgb(227, 230, 235) rgb(227, 230, 235); border-image: none; border-radius: 10px;"><a href="https://www.linkedin.com/in/rafael-stutz/" style="font-weight: 600;">Rafael Stutz</a><span style="font-size: 14px; color: rgb(90, 97, 112);">Master’s student, Computer Science, PUC-Rio · co-advisor · since 2026</span></div>
 
-<div style="display: flex; flex-direction: column; gap: 2px; padding: 16px 18px; border-width: 3px 1px 1px; border-style: solid; border-color: rgb(29, 92, 140) rgb(227, 230, 235) rgb(227, 230, 235); border-image: none; border-radius: 10px;"><a href="https://jasperchen-us.github.io/" style="font-weight: 600;">Taoyi Chen</a><span style="font-size: 14px; color: rgb(90, 97, 112);">Ph.D. student, Statistics, Ohio State · mentee since 2024, from his M.S. at Michigan</span><span style="font-size: 14px; color: rgb(21, 24, 30); margin-top: 4px;">Auditing where prediction models are miscalibrated, and for whom.</span></div>
-
 <div style="display: flex; flex-direction: column; gap: 2px; padding: 16px 18px; border-width: 3px 1px 1px; border-style: solid; border-color: rgb(29, 92, 140) rgb(227, 230, 235) rgb(227, 230, 235); border-image: none; border-radius: 10px;"><a href="https://kleytondacosta.netlify.app/" style="font-weight: 600;">Kleyton da Costa</a><span style="font-size: 14px; color: rgb(90, 97, 112);">Ph.D. student, Computer Science, University College London · mentee since 2022</span><span style="font-size: 14px; color: rgb(21, 24, 30); margin-top: 4px;">Tsallis statistics in machine learning: sparse attention, graph models and divergences.</span></div>
 
 </div>
@@ -70,12 +72,11 @@ a:hover{text-decoration-color:#E8A900;text-decoration-thickness:2px;text-underli
 <section style="display: flex; flex-direction: column; gap: 6px;">
 <h2 class="rh" style="margin: 0px; font-family: &quot;Space Grotesk&quot;, sans-serif; font-size: 24px; font-weight: 600;">Alumni</h2>
 <ul style="margin: 0px; padding-left: 20px; display: flex; flex-direction: column; gap: 4px; font-size: 15px; color: rgb(59, 66, 80);">
+<li><a href="https://jasperchen-us.github.io/">Taoyi Chen</a>, mentee from an M.S. in Statistics at Michigan; now a Ph.D. student in Statistics at Ohio State.</li>
 <li><a href="https://kleytondacosta.netlify.app/">Kleyton da Costa</a>, master’s in Computer Science, PUC-Rio (advisor, 2024–2025).</li>
 <li><a href="https://www.linkedin.com/in/ziwen-jasmine-jia-9a0357197/">Jasmine (Ziwen) Jia</a>, master’s in Data Science for Public Policy, Georgetown (mentee, 2022).</li>
 </ul>
 </section>
-
-<p style="margin: 0px; font-size: 14px; color: rgb(90, 97, 112);">Postdoc applicants: Utah's <a href="https://rai.utah.edu/opportunities/postdoctoral-fellows/">Responsible AI Postdoctoral Fellowship</a> lists me as a possible <a href="https://rai.utah.edu/opportunities/postdoctoral-fellows/interested-faculty/">mentor</a>.</p>
 
 <footer class="wave" style="font-size: 13px; color: rgb(90, 97, 112);">© 2026 Bernardo Modenesi · Salt Lake City, Utah</footer>
 </div>
@@ -85,16 +86,20 @@ a:hover{text-decoration-color:#E8A900;text-decoration-thickness:2px;text-underli
 <div style="max-width: 960px; margin: 0 auto; padding: 28px 28px 56px; display: flex; flex-direction: column; gap: 40px">
 
 <div class="nav" style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 8px 24px">
-<a href="index.html" class="seal" style="font-family: 'Space Grotesk', sans-serif; font-size: 19px; font-weight: 600; color: #15181E"><img src="assets/favicon.svg" alt="" width="26" height="26">Bernardo Modenesi</a>
+<a href="index.html" class="seal" style="font-family: 'Space Grotesk', sans-serif; font-size: 19px; font-weight: 600; color: #15181E"><img src="assets/favicon.svg" alt="" width="36" height="36">Bernardo Modenesi</a>
 <nav aria-label="Main" style="display: flex; flex-wrap: wrap; gap: 4px 20px; font-size: 15px; font-weight: 500; text-transform: lowercase">
-<a href="research.html">research</a><a href="group.html" style="color: #1D5C8C">group</a><a href="software.html">software</a><a href="teaching.html">teaching</a><a href="talks.html">talks</a><a href="files/CV_modenesi.pdf">cv</a>
+<a href="research.html">research</a><a href="group.html" style="color: #1D5C8C">group</a><a href="software.html">software</a><a href="teaching.html">teaching</a><a href="talks.html">talks</a><a href="misc.html">misc</a><a href="files/CV_modenesi.pdf" target="_blank" rel="noopener">cv</a><a href="https://scholar.google.com/citations?user=rldiJ38AAAAJ&amp;hl=en" class="soc" aria-label="Google Scholar" title="Google Scholar"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><rect width="24" height="24" rx="5" fill="#4285F4"></rect><path fill="#FFFFFF" transform="translate(4 4) scale(0.6667)" d="M5.242 13.769L0 9.5 12 0l12 9.5-5.242 4.269C17.548 11.249 14.978 9.5 12 9.5c-2.977 0-5.548 1.748-6.758 4.269zM12 10a7 7 0 1 0 0 14 7 7 0 0 0 0-14z"></path></svg></a><a href="https://github.com/modenesi" class="soc" aria-label="GitHub" title="GitHub"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"></path></svg></a>
 </nav>
 </div>
+
+<figure class="bnr"><img src="img/photos/wasatch_lake.jpg" alt="A mountain lake reflecting granite peaks" style="object-position: 50% 45%"><figcaption>Big Cottonwood Canyon, Utah</figcaption></figure>
 
 <section style="display: flex; flex-direction: column; gap: 10px; max-width: 720px">
 <h1 style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 40px; line-height: 1.1; font-weight: 600">Group</h1>
 <p style="margin: 0; font-size: 18px; color: #3B4250">The students and postdocs I advise and mentor, and what they work on.</p>
 </section>
+
+<div style="display: flex; flex-wrap: wrap; gap: 6px 14px; align-items: baseline; padding: 14px 18px; border-radius: 10px; background: #EEF4FA; border-left: 4px solid #F2B705"><span style="font-size: 12px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: #1D5C8C"><span class="star" aria-hidden="true">★</span> Postdocs</span><span style="flex: 1 1 420px; font-size: 15px">Apply to Utah's <a href="https://rai.utah.edu/opportunities/postdoctoral-fellows/">Responsible AI Postdoctoral Fellowship</a> and name me as your mentor: the fellowship lists me as a <a href="https://rai.utah.edu/opportunities/postdoctoral-fellows/interested-faculty/">possible mentor</a>.</span></div>
 
 <section style="display: flex; flex-direction: column; gap: 14px">
 <h2 class="rh" style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 24px; font-weight: 600">Current</h2>
@@ -108,12 +113,11 @@ a:hover{text-decoration-color:#E8A900;text-decoration-thickness:2px;text-underli
 <section style="display: flex; flex-direction: column; gap: 6px">
 <h2 class="rh" style="margin: 0; font-family: 'Space Grotesk', sans-serif; font-size: 24px; font-weight: 600">Alumni</h2>
 <ul style="margin: 0; padding-left: 20px; display: flex; flex-direction: column; gap: 4px; font-size: 15px; color: #3B4250">
+<li><a href="https://jasperchen-us.github.io/">Taoyi Chen</a>, mentee from an M.S. in Statistics at Michigan; now a Ph.D. student in Statistics at Ohio State.</li>
 <li><a href="https://kleytondacosta.netlify.app/">Kleyton da Costa</a>, master’s in Computer Science, PUC-Rio (advisor, 2024–2025).</li>
 <li><a href="https://www.linkedin.com/in/ziwen-jasmine-jia-9a0357197/">Jasmine (Ziwen) Jia</a>, master’s in Data Science for Public Policy, Georgetown (mentee, 2022).</li>
 </ul>
 </section>
-
-<p style="margin: 0; font-size: 14px; color: #5A6170">Postdoc applicants: Utah's <a href="https://rai.utah.edu/opportunities/postdoctoral-fellows/">Responsible AI Postdoctoral Fellowship</a> lists me as a possible <a href="https://rai.utah.edu/opportunities/postdoctoral-fellows/interested-faculty/">mentor</a>.</p>
 
 <footer class="wave" style="font-size: 13px; color: #5A6170">© 2026 Bernardo Modenesi · Salt Lake City, Utah</footer>
 </div>
@@ -129,7 +133,6 @@ return { people: [
 { name: 'Yongjun Lee', role: 'Ph.D. student, Biostatistics · since 2026', topic: '', href: 'https://medicine.utah.edu/population-health-sciences/staff/yongjun-lee' },
 { name: 'Brenna Kelly', role: 'Postdoc, One-U Responsible AI · since 2026 · co-mentored with Heather Holmes', topic: 'Interpretable causal AI for wildfire smoke and chemical mixtures.', href: 'https://rai.utah.edu/postdocs-dec-2025/' },
 { name: 'Rafael Stutz', role: 'Master’s student, Computer Science, PUC-Rio · co-advisor · since 2026', topic: '', href: 'https://www.linkedin.com/in/rafael-stutz/' },
-{ name: 'Taoyi Chen', role: 'Ph.D. student, Statistics, Ohio State · mentee since 2024, from his M.S. at Michigan', topic: 'Auditing where prediction models are miscalibrated, and for whom.', href: 'https://jasperchen-us.github.io/' },
 { name: 'Kleyton da Costa', role: 'Ph.D. student, Computer Science, University College London · mentee since 2022', topic: 'Tsallis statistics in machine learning: sparse attention, graph models and divergences.', href: 'https://kleytondacosta.netlify.app/' }
 ] };
 }
